@@ -1,0 +1,10 @@
+{
+  "name": "com.tesseract.ui",
+  "displayName": "Tesseract UI",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "Base UI components: UIPanel with animation, MovableUI for draggable panels, and generic SelectableSlot/Group system.",
+  "author": { "name": "Tesseract Studio" },
+  "dependencies": { "com.tesseract.core": "1.1.0" },
+  "keywords": ["ui", "panel", "slot", "selection", "draggable"]
+}
