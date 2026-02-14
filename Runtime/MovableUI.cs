@@ -65,9 +65,6 @@ namespace Tesseract.UI
                 rectTransform.anchoredPosition = ClampPosition(rectTransform.anchoredPosition);
         }
 
-        protected virtual void Save() { }
-        protected virtual void Load() { }
-
         private Vector2 ClampPosition(Vector2 targetPosition)
         {
             Vector2 halfSize = rectTransform.sizeDelta / 2f;

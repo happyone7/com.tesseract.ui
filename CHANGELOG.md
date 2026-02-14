@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.0] - 2026-02-14
+### Fixed
+- SelectableGroup.OnSelectedSlot(): 이미 선택된 슬롯에 중복 Select() 호출 제거 (무한 재귀 위험 해소)
+- SelectableGroup.Initialize(): 불필요한 Clear() 호출 제거
+
+### Changed
+- MovableUI: 사용되지 않는 빈 Save()/Load() 메서드 제거
+
 ## [1.0.0] - 2026-02-14
 ### Added
 - UIPanel: Base panel with Show/Hide/Toggle and Animator animation support

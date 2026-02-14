@@ -25,8 +25,6 @@ namespace Tesseract.UI
             for (int i = 0; i < slotParent.childCount; i++)
                 Destroy(slotParent.GetChild(i).gameObject);
 
-            selectableSlots.Clear();
-
             foreach (var data in datas)
                 AddSlot(data);
 
@@ -57,7 +55,6 @@ namespace Tesseract.UI
 
         public void OnSelectedSlot(SelectableSlot<T> selectedSlot)
         {
-            selectedSlot.Select();
             currentSlotIndex = selectableSlots.IndexOf(selectedSlot);
 
             foreach (var slot in selectableSlots)
