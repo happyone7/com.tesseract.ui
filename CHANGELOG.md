@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.1] - 2026-02-15
+### Fixed
+- 모든 파일/폴더에 .meta 파일 추가 (Unity immutable folder 경고 해결)
+
 ## [1.1.0] - 2026-02-14
 ### Fixed
 - SelectableGroup.OnSelectedSlot(): 이미 선택된 슬롯에 중복 Select() 호출 제거 (무한 재귀 위험 해소)
